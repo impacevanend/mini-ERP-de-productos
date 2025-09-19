@@ -1,0 +1,10 @@
+.actions { margin: 8px 0 16px; }
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 260px)) auto;
+  gap: 12px;
+  align-items: end;
+  margin: 8px 0 12px;
+}
+table { width: 100%; }
+mat-paginator { margin-top: 8px; }
